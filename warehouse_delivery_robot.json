@@ -1,0 +1,291 @@
+{
+  "name": "ParcelRunner - Warehouse Delivery Robot",
+  "shortDescription": "Compact warehouse delivery robot",
+  "longDescription": "<p>Two-motor parcel delivery robot with a forward ultrasonic distance sensor.</p>",
+  "longerDescription": "<h3>ParcelRunner</h3><ul><li>Motor A: left wheel</li><li>Motor B: right wheel</li><li>In1: color sensor</li><li>In2: ultrasonic distance sensor, forward-facing</li><li>In3: gyro</li><li>In4: GPS</li></ul>",
+  "thumbnail": "",
+  "bodyHeight": 4,
+  "bodyWidth": 14,
+  "bodyLength": 16,
+  "wheels": true,
+  "wheelDiameter": 5.6,
+  "wheelWidth": 0.8,
+  "wheelToBodyOffset": 0.2,
+  "bodyEdgeToWheelCenterY": 1,
+  "bodyEdgeToWheelCenterZ": 2,
+  "caster": true,
+  "casterDiameter": 5.6,
+  "casterOffsetZ": 0,
+  "bodyMass": 1500,
+  "wheelMass": 200,
+  "casterMass": 0,
+  "wheelFriction": 10,
+  "bodyFriction": 0,
+  "casterFriction": 0,
+  "color": "#1d6275",
+  "opacity": 1,
+  "options": {},
+  "components": [
+    {
+      "type": "ColorSensor",
+      "position": [
+        0,
+        -1,
+        9
+      ],
+      "rotation": [
+        1.5707963267948966,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "UltrasonicSensor",
+      "position": [
+        0,
+        2.5,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "GyroSensor",
+      "position": [
+        -4.8,
+        2.5,
+        2.5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "GPSSensor",
+      "position": [
+        4.8,
+        2.5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": null
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        2.2,
+        -1.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 12.8,
+        "height": 0.5,
+        "depth": 12.6,
+        "color": "#e7a92d"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        3.0,
+        -1.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 10.8,
+        "height": 1.2,
+        "depth": 11.0,
+        "color": "#28566b"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        4.2,
+        -1.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 9.7,
+        "height": 0.65,
+        "depth": 10.0,
+        "color": "#f4ba4b"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        6.35,
+        -2.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 7.4,
+        "height": 3.7,
+        "depth": 5.9,
+        "color": "#c58a50"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        8.23,
+        -2.3
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 1.0,
+        "height": 0.14,
+        "depth": 5.95,
+        "color": "#efd5a0"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        8.28,
+        -1.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 2.8,
+        "height": 0.15,
+        "depth": 1.65,
+        "color": "#f9f6e9"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        0,
+        8.37,
+        -1.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 1.4,
+        "height": 0.12,
+        "depth": 0.34,
+        "color": "#35414d"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        -4.7,
+        2.9,
+        5.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 2.2,
+        "height": 1.0,
+        "depth": 0.55,
+        "color": "#f4ba4b"
+      }
+    },
+    {
+      "type": "Box",
+      "position": [
+        4.7,
+        2.9,
+        5.8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "width": 2.2,
+        "height": 1.0,
+        "depth": 0.55,
+        "color": "#f4ba4b"
+      }
+    },
+    {
+      "type": "Sphere",
+      "position": [
+        -4.6,
+        4.4,
+        4.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "diameter": 0.85,
+        "color": "#41b883"
+      }
+    },
+    {
+      "type": "Sphere",
+      "position": [
+        4.6,
+        4.4,
+        4.35
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "options": {
+        "diameter": 0.85,
+        "color": "#41b883"
+      }
+    }
+  ]
+}
